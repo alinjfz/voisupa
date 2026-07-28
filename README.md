@@ -2,6 +2,14 @@
 
 RepoFM turns a public GitHub repository into a shareable two-host podcast episode.
 
+<p align="center">
+  <a href="https://youtu.be/bheg8uTRMts">
+    <img src="https://img.youtube.com/vi/bheg8uTRMts/hqdefault.jpg" alt="Watch the RepoFM demo" width="720" />
+  </a>
+</p>
+
+<p align="center"><em>Click to watch RepoFM turn a repository into a podcast.</em></p>
+
 Paste a repo URL, pick a host template, and the app:
 
 1. Fetches the repo README, file tree, key files, and recent commits from GitHub.
